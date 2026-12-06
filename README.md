@@ -16,13 +16,12 @@ Crop stress detection that classifies plant conditions from smartphone or drone 
 
 ### Experience
 
-- **Growth Manager, [Higgsfield](https://higgsfield.ai)** (Jun to Sep 2026). Quit to build something of my own.
-- **Hardware Researcher, [New Uzbekistan University](https://newuu.uz)** (Jan to Jun 2026). Designed the transmitter coils and floor layout for a wireless charging system
-, so rovers charge as they move instead of docking.
+- **GTM, [Higgsfield](https://higgsfield.ai)** (Jun to Sep 2026). Quit to build something of my own.
+- **Hardware Researcher, [New Uzbekistan University](https://newuu.uz)** (Jan to Jun 2026). Designed the transmitter coils and floor layout for a wireless charging system, so rovers charge as they move instead of docking.
 - **Co-Founder, [Apollo](https://tryapollo.uz)** (Nov 2025 to Apr 2026). Trained the crop disease detection models.
 - **Founder, [Agora](https://agorawriting.com)** (Jan 2025 to May 2026). Started an admissions writing program at 18. It made $80K in its first year and was acquired by a
  bigger education company.
 
 ### Elsewhere
 
-[Website](https://husanisomiddinov.com) ¬∑ [X](https://x.com/HusanIsamiddin) ¬∑ [Writing](https://isomiddinov.substack.com)
+[Website](https://husanisomiddinov.com), [X](https://x.com/husanisa), [Writing](https://isomiddinov.substack.com)
