@@ -10,7 +10,7 @@ A full ROS2 mapping and navigation pipeline for TurtleBot3 in Gazebo, from SLAM 
 rrival error, all in Docker.
 `ROS2` `Python` `Nav2` `Gazebo` `Docker`
 
-**[Apollo: Computer Vision for Crops](https://github.com/bilalsea2/apollo-ai)** ¬∑ [live](https://tryapollo.vercel.app)
+**[Apollo: Computer Vision for Crops](https://github.com/bilalsea2/apollo-ai)**
 Crop stress detection that classifies plant conditions from smartphone or drone images. Won 1st place out of 1,300 teams at AI500 and a $20K grant.
 `Next.js` `TypeScript` `FastAPI` `ONNX Runtime` `ResNet-18`
 
