@@ -22,6 +22,4 @@ Crop stress detection that classifies plant conditions from smartphone or drone 
 - **Founder, [Agora](https://agorawriting.com)** (Jan 2025 to May 2026). Started an admissions writing program at 18. It made $80K in its first year and was acquired by a
  bigger education company.
 
-### Elsewhere
-
 [Website](https://husanisomiddinov.com), [X](https://x.com/husanisa), [Writing](https://isomiddinov.substack.com)
