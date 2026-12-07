@@ -3,4 +3,4 @@
 🇺🇿 19, from Uzbekistan, a country in the middle of somewhere.<br>
 🤖 These days I'm researching imitation learning for mobile robots.
 
-🌐 [husanisomiddinov.com](https://husanisomiddinov.com) · 𝕏 [@HusanIsamiddin](https://x.com/HusanIsamiddin)
+🌐 [husanisomiddinov.com](https://husanisomiddinov.com) · 𝕏 [@husanisa](https://x.com/husanisa)
